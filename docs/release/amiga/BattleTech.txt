@@ -1,0 +1,109 @@
+BATTLETECH dla Amigi (z karta Warp)
+===================================
+
+BattleTech: A Game of Armored Combat (Extreme Entertainment Group / FASA,
+1994) z Mega Drive na Amige. Ten port wykonuje oryginalny kod gry z Mega
+Drive bezposrednio na procesorze 68060 karty Warp: procesor gry nie jest
+emulowany, sprzet Mega Drive (obraz, dzwiek, pady) zastapil kod Amigi.
+Potrzebny jest wlasny zrzut kartridza (patrz Install.txt).
+
+Port przeznaczony dla Amigi 500 / 1200 / 3000 / 4000 z karta Warp (Warp 560,
+1240, 1260, 1260 Extreme, 7060) i procesorem 68060. Sprawdzony na A1200
+z Warp 1260 i na A4000 z Warp 7060: 60 klatek na sekunde we wszystkich
+szesciu misjach. To wersja testowa (beta).
+
+
+WYMAGANIA
+---------
+- Amiga z 68060 (karta Warp), AmigaOS 3.2; co najmniej 16 MB wolnej pamieci
+  Fast (z dzwiekiem ok. 32 MB) - przy mniejszej gra mowi o tym w okienku
+- RTG (Picasso96) - karta graficzna Warpa, najlepiej ekran 60 Hz (HDMI)
+- mmu.library (MMULib, Thomas Richter, Aminet: util/libs/MMULib)
+- wlasny zrzut kartridza "BattleTech (USA)", 2 MB
+- dzwiek: nagrania dzwiekow gry w szufladzie sounds (patrz Install.txt);
+  bez nich gra jest cicha
+- do zgloszen bledow: dzialajacy stos TCP/IP (np. Roadshow)
+
+
+URUCHOMIENIE
+------------
+Kliknij dwa razy "BattleTech". Otwiera sie okno ustawien:
+
+- Dzwiek: Paula (najszybsza) albo AHI.
+- Sterowanie: osobno dla gracza 1 i gracza 2. Kazdy gracz ma urzadzenie:
+  klawiatura, joystick albo pad CD32 (gracz 2 takze "Brak"). Przy kazdym
+  dzialaniu (kierunki, bron A, B, C, Start, pauza) okno pokazuje klawisz
+  albo przycisk, "Zmien" go zmienia, lampka swieci, gdy naciskasz.
+  Klawiature moze miec tylko jeden gracz.
+- Graj zapisuje ustawienia i uruchamia gre, okno ustawien sie zamyka.
+
+Przed gra kilka sekund trwa wczytywanie dzwiekow (napis LOADING z procentem).
+Gra dziala jak amerykanska konsola Mega Drive (NTSC, 60 klatek na sekunde),
+w rytmie odswiezania ekranu. Haslo misji wpisuje sie w menu gry (OPTIONS,
+PASSWORD).
+
+
+DWOCH GRACZY
+------------
+DUAL START w menu gry: dwoch graczy steruje jednym mechem, kazdy swoim
+joystickiem albo klawiatura.
+- Dwa joysticki: gracz 1 w porcie joysticka, gracz 2 w porcie myszy.
+- Klawiatura + joystick: gracz z joystickiem uzywa portu joysticka.
+- Pad CD32 dziala jak joystick, w tym samym porcie.
+Okno ustawien pokazuje przy kazdym graczu jego port.
+
+
+KLAWIATURA (domyslnie)
+----------------------
+  strzalki  ruch
+  Z         bron A
+  X         bron B
+  A         bron C
+  Return    Start (w misji: radar, stan mecha, cel misji)
+  Spacja    poza misja jak Start
+  P         pauza
+  Esc       w misji: pytanie, drugie Esc wraca do poczatku (logo)
+            poza misja: pytanie, drugie Esc konczy gre
+  F10, Help zgloszenie bledu (nizej)
+
+
+JOYSTICK
+--------
+  przycisk 1          bron A
+  przycisk 2          bron B
+  przyciski 1 i 2     bron C (wcisnij oba naraz)
+  poza misja 1        Start (menu, odprawa, wybor broni)
+  klawisz 1 / 2       Start gracza 1 / gracza 2 w misji (do zmiany)
+  P                   pauza
+
+Pad CD32: czerwony = bron A, niebieski = bron B, zielony = bron C,
+Play = Start, zolty = pauza (do zmiany w oknie ustawien).
+
+
+ZGLASZANIE BLEDOW (F10)
+-----------------------
+F10 albo Help zatrzymuje gre i zapisuje szuflade user/bugNNN w szufladzie
+gry: bugNNN.txt (wersja, Twoja Amiga, ustawienia, stan gry),
+bugNNN-screen.bmp (obraz) i bugNNN.bin (stan konsoli). Potem na Workbenchu
+otwiera sie okno programu WarpReport: Twoj e-mail (zapamietany na nastepny
+raz) i opis do 1000 znakow. "Send" wysyla zgloszenie z tymi plikami na serwer
+gier (potrzebne TCP/IP), "Exit" zamyka okno bez wysylania. Po zamknieciu okna
+gra wraca. Podaj zawsze numer wersji (w tytule okna ustawien albo
+"Version BattleTech" w Shellu).
+
+
+OPCJE DLA ZAAWANSOWANYCH
+------------------------
+Program gry (BattleTechNative) przyjmuje opcje w Shellu, m.in.:
+  LOG=plik       dziennik dzialania (diagnostyka)
+  SNDPRELOAD     wszystkie nagrania muzyki od razu w pamieci (ok. 46 MB
+                 wiecej); domyslnie utwor wczytywany przy pierwszym uzyciu
+
+
+PRAWA
+-----
+BattleTech (C) 1994 FASA Corporation; gra Extreme Entertainment Group /
+Malibu Interactive. BattleTech, Mech, AeroTech i MechWarrior sa znakami
+towarowymi FASA Corporation. Ten port nie zawiera kodu ani danych gry -
+tylko program, ktory uruchamia Twoj zrzut kartridza. Kod portu: GNU GPL 2
+(doc/COPYING).

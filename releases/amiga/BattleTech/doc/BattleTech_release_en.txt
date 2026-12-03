@@ -1,0 +1,24 @@
+BattleTech for the Amiga - release history
+==========================================
+
+Report bugs with F10 (or Help) in the game: it saves the game state and a
+picture and opens the report window. Give the release number (settings
+window title or "Version BattleTech" in the Shell).
+
+0.04 (3.12.2026) - first test version
+- The Mega Drive game runs natively on the 68060 (Warp card): logos, intro,
+  title, briefings, weapon select, all six missions, mission passwords.
+- 60 frames per second in step with the screen refresh (NTSC, like the US
+  console), with real shadow and highlight like on the console.
+- Two players (DUAL START): two joysticks (joystick port and mouse port) or
+  keyboard + joystick; CD32 pad.
+- Joystick: button 1 weapon A, 2 weapon B, both together weapon C.
+- Settings window with the game's actions for both players and a live
+  view of the buttons.
+- Sound from recordings of the game sounds through Paula or AHI; LOADING
+  with a percentage before the game, music is loaded when a tune is first
+  used.
+- The game needs at least 16 MB of free Fast RAM (about 32 MB with sound);
+  with less, it says so in a requester before starting.
+- Esc with a question; F10 / Help: bug report in the WarpReport window on the
+  Workbench.

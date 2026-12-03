@@ -1,0 +1,24 @@
+BattleTech - instalacja / installation
+======================================
+
+PL
+1. Rozpakuj szuflade BattleTech (np. do Work:Games).
+2. Zainstaluj mmu.library (MMULib z Aminetu: util/libs/MMULib), jesli jej
+   nie masz w LIBS:.
+3. Skopiuj zrzut swojego kartridza "BattleTech (USA)"
+   (2 MB, SHA-1 ee22ae12053928b652f9b9f513499181b01c8429) do szuflady rom
+   jako btech.md.
+4. Dzwiek: nagrania dzwiekow gry (index.txt i pliki *.snd) w szufladzie
+   sounds. Bez nich gra dziala bez dzwieku.
+5. Kliknij dwa razy ikone BattleTech.
+
+EN
+1. Unpack the BattleTech drawer (e.g. to Work:Games).
+2. Install mmu.library (MMULib from Aminet: util/libs/MMULib) if it is not
+   in LIBS: yet.
+3. Copy your dump of the "BattleTech (USA)" cartridge
+   (2 MB, SHA-1 ee22ae12053928b652f9b9f513499181b01c8429) to the rom drawer
+   as btech.md.
+4. Sound: recordings of the game sounds (index.txt and *.snd files) in the
+   sounds drawer. Without them the game is silent.
+5. Double-click the BattleTech icon.
